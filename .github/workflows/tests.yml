@@ -20,6 +20,9 @@ jobs:
           extensions: curl, pdo_sqlite, sqlite3
           coverage: none
 
+      - name: Mostrar la versión de PHP
+        run: php -v
+
       - name: Instalar dependencias
         run: composer install --no-interaction --prefer-dist
 
